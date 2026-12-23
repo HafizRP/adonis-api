@@ -1,6 +1,5 @@
-# adonis-api-starter
+# adonis-api
 
-Includes PostgreSQL, and basic authentication routes.
+AdonisJS REST API starter with PostgreSQL and basic authentication routes.
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/W93Y6g?referralCode=FxdLjJ)
-(1 click deploy)
+Configure the `.env` file before running and see `package.json` for the available development scripts.
